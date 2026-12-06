@@ -1,0 +1,5 @@
+Initial 1.0.0 release of CutWise:
+- 1D linear and 2D sheet-goods cut-list optimization
+- Kerf, grain direction, stock library, and offcut tracking
+- Workshop PDF cut-sheet export and CSV/JSON backups
+- Zero permissions and 100% offline operation

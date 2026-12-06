@@ -1,0 +1,16 @@
+CutWise is an offline-first 1D linear lumber/pipe and 2D sheet-goods cut-list optimizer built for woodworkers, metalworkers, cabinetmakers, and DIY workshop planning.
+
+Key features:
+- 1D linear cutting optimizer for boards, trim, extrusions, and pipe stock
+- 2D guillotine/sheet-goods nesting optimizer for plywood, MDF, acrylic, and sheet metal
+- Configurable blade kerf width, edge trim allowance, and grain direction constraints
+- Stock inventory library and reusable project templates
+- Interactive cut diagrams with waste percentage and offcut tracking
+- Printable workshop cut-sheet PDF export and CSV/JSON project backup and import
+
+Privacy and permissions:
+- Requires zero Android runtime permissions
+- Zero network access: INTERNET and ACCESS_NETWORK_STATE permissions are explicitly removed at build time
+- All optimization math runs locally on your device with no ads or tracking
+
+Licensed under the GNU General Public License v3.0 or later.
